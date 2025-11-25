@@ -1,0 +1,83 @@
+:root {
+  /* Colors - High Contrast Friendly */
+  --color-primary: #0056b3; /* Deep Blue */
+  --color-primary-light: #e6f0ff;
+  --color-secondary: #28a745; /* Green */
+  --color-text: #212529; /* Almost Black */
+  --color-text-light: #495057;
+  --color-background: #ffffff;
+  --color-surface: #f8f9fa;
+  --color-border: #dee2e6;
+  --color-error: #dc3545;
+  --color-warning: #ffc107;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-base: 20px; /* Large base size for readability */
+  --font-size-sm: 16px;
+  --font-size-lg: 24px;
+  --font-size-xl: 32px;
+  --font-size-xxl: 40px;
+  
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+}
+
+/* High Contrast Mode - Toggled via class on body */
+body.high-contrast {
+  --color-primary: #000080; /* Navy */
+  --color-primary-light: #ffffff;
+  --color-secondary: #006400; /* Dark Green */
+  --color-text: #000000;
+  --color-text-light: #000000;
+  --color-background: #ffffff;
+  --color-surface: #ffffff;
+  --color-border: #000000;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  background-color: var(--color-background);
+  line-height: 1.6;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Accessibility Utilities */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Large touch targets */
+button {
+  min-height: 48px;
+  cursor: pointer;
+}
